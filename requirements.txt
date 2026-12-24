@@ -1,0 +1,12 @@
+numpy
+opencv-python
+matplotlib
+jupyter
+
+# final project only
+torch
+einops
+timm
+thop
+scikit-image
+tqdm
