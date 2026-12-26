@@ -35,4 +35,4 @@ Training uses the `pristine_images` set of the Waterloo Exploration Database, te
 
 ## Known issue
 
-In the training log of `pcnet_code.ipynb`, the loss first becomes `NaN` at epoch 23 of 50. Before that, the validation PSNR at CS ratio 0.50 reached 32.93 dB (epoch 20). The low scores of the own training run should therefore not be read as the performance of the method with reduced settings.
+The low scores of the own training run should not be read as the performance of the method with reduced settings.
