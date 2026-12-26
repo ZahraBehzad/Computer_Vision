@@ -18,7 +18,7 @@ Official code and pretrained weights by the paper's authors: <https://github.com
 
 ## Data and weights
 
-Not included in this repository. Training uses the `pristine_images` set of the Waterloo Exploration Database, testing uses Set11. The notebooks expect Kaggle paths (`/kaggle/input/...`); change them to match your setup.
+Training uses the `pristine_images` set of the Waterloo Exploration Database, testing uses Set11. The notebooks expect Kaggle paths (`/kaggle/input/...`); change them to match your setup.
 
 ## Results (average PSNR in dB / SSIM, from the notebook outputs)
 
