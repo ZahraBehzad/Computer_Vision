@@ -14,7 +14,7 @@ Official code and pretrained weights by the paper's authors: <https://github.com
 | `pcnet-test-on-pretrained.ipynb` | Testing with the authors' pretrained weights |
 | `report.pdf` | Project report |
 | `presentation_file/PCNet.pptx` | Class presentation with speaker notes |
-| `results/` | Output folders (no output files are included) |
+| `results/` | Output files |
 
 ## Data and weights
 
